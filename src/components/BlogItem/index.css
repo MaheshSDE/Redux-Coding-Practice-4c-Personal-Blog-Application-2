@@ -1,0 +1,52 @@
+.blog-item {
+  background-color: #fff;
+  color: black;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  font-family: 'Roboto';
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blog-item-image {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+.blog-item-title {
+  font-size: 24px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.blog-item-subtitle {
+  font-size: 15px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.blog-item-description,
+.blog-item-category {
+  font-size: 16px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.blog-item-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ab47bc;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.blog-item-button:hover {
+  background-color: #9c27b0;
+}

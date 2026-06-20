@@ -1,0 +1,18 @@
+.category-selector {
+  text-align: center;
+}
+
+.heading-text {
+  margin-bottom: 20px;
+  color: #4a148c;
+}
+
+.selector {
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  background-color: #f9f9f9;
+}
